@@ -1,0 +1,8 @@
+This is an example file for testing the TCP server. 
+You can use this file to test the /read command. 
+ 
+Server Features: 
+- Multiple client connections 
+- Admin and regular user privileges 
+- File operations 
+- Real-time monitoring 

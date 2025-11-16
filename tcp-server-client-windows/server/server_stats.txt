@@ -1,0 +1,10 @@
+=== SERVER STATISTICS ===
+Timestamp: Sun Nov 16 15:52:34 2025
+Active connections: 2
+Total messages: 4
+Total bytes received: 20
+Total bytes sent: 0
+
+=== ACTIVE CLIENTS ===
+Client 2: IP=127.0.0.1, Messages=1, Received=5 bytes, Sent=0 bytes
+Client 3: IP=127.0.0.1, Messages=1, Received=5 bytes, Sent=0 bytes
